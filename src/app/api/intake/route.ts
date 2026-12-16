@@ -83,7 +83,7 @@ export async function POST(request: Request) {
 
   if (!result.ok) {
     console.error('intake: Clio Grow lead create failed', result.status, result.body);
-    return Response.json({ error: 'Something went wrong. Please call or email instead.' }, { status: 502 });
+    return Response.json({ error: 'Something went wrong. Please call instead.' }, { status: 502 });
   }
 
   return Response.json({ ok: true, via: 'direct' });

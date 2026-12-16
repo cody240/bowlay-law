@@ -2,7 +2,7 @@
 
 import IntakeForm from '@/components/IntakeForm';
 import { trackEvent } from '@/lib/analytics';
-import { CASE_REVIEW_ID, EMAIL, PHONE_DISPLAY, PHONE_TEL } from '@/lib/contact';
+import { CASE_REVIEW_ID, PHONE_DISPLAY, PHONE_TEL } from '@/lib/contact';
 
 export default function ContactPage() {
   return (
@@ -47,13 +47,6 @@ export default function ContactPage() {
                   className="flex items-center gap-2 text-brand hover:text-brand-mid transition-colors font-medium"
                 >
                   📞 {PHONE_DISPLAY}
-                </a>
-                <a
-                  href={`mailto:${EMAIL}`}
-                  onClick={() => trackEvent('email_click', { location: 'contact_page' })}
-                  className="flex items-center gap-2 text-brand hover:text-brand-mid transition-colors font-medium"
-                >
-                  ✉️ {EMAIL}
                 </a>
               </div>
             </div>
