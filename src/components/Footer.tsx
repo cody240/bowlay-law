@@ -2,7 +2,7 @@
 
 import Link from 'next/link';
 import { trackEvent } from '@/lib/analytics';
-import { EMAIL, PHONE_DISPLAY, PHONE_TEL } from '@/lib/contact';
+import { PHONE_DISPLAY, PHONE_TEL } from '@/lib/contact';
 
 const navLinks = [
   { href: '/', label: 'Home' },
@@ -49,13 +49,6 @@ export default function Footer() {
                 onClick={() => trackEvent('phone_click', { location: 'footer' })}
               >
                 {PHONE_DISPLAY}
-              </a>
-              <a
-                href={`mailto:${EMAIL}`}
-                className="text-sm text-white/60 hover:text-white transition-colors"
-                onClick={() => trackEvent('email_click', { location: 'footer' })}
-              >
-                {EMAIL}
               </a>
             </div>
           </div>
